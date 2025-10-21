@@ -8,11 +8,17 @@
 </head>
 <body>
   <header class="site-header">
-    <div class="container">
-      <h1 class="site-title">Kalpaang Sen</h1>
+    <div class="container header-grid">
+      <div>
+        <h1 class="site-title">Kalpaang Sen</h1>
+        <p class="muted small">B. Tech (CSE) — VIT Bhopal | kr2mikado@gmail.com | +91 81750 80345 / +91 83170 25930</p>
+      </div>
       <nav class="site-nav">
         <a href="#about">About</a>
+        <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#experience">Internships</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
       </nav>
     </div>
@@ -21,26 +27,101 @@
   <main class="container">
     <section id="about" class="card">
       <h2>About</h2>
-      <p>Hi — I'm Kalpaang Sen (Yuuki). I build web experiences with a focus on clean design and performance. This is a starter portfolio you can customize.</p>
+      <p>Hi — I'm Kalpaang Sen (Yuuki). I build web experiences and AI-powered tools with a focus on clean design, performance, and practical machine learning solutions. I'm currently pursuing B.Tech (CSE) at VIT Bhopal and a BS degree at IIT Madras.</p>
+    </section>
+
+    <section id="skills" class="card">
+      <h2>Technical Skills</h2>
+      <ul class="two-col">
+        <li>Java</li>
+        <li>Python</li>
+        <li>C++, C</li>
+        <li>JavaScript, HTML, CSS</li>
+        <li>SQL, jQuery</li>
+        <li>Algorithms & Data Structures</li>
+        <li>Cloud: AWS (Technical Essentials, Cloud Computing)</li>
+        <li>Graphics Design</li>
+        <li>Project Management</li>
+      </ul>
     </section>
 
     <section id="projects" class="card">
-      <h2>Projects</h2>
-      <div class="grid">
+      <h2>Academic Projects</h2>
+      <div class="project-list">
         <article class="project">
-          <h3>Project One</h3>
-          <p>Short description of project one. Add links and screenshots here.</p>
+          <h3>Job Recommendation System</h3>
+          <p>Developed a recommendation engine using Python that suggests relevant jobs based on skills, experience, and interests. Implemented user profiling and job-matching ML algorithms to provide personalized suggestions.</p>
         </article>
+
         <article class="project">
-          <h3>Project Two</h3>
-          <p>Short description of project two.</p>
+          <h3>AI-powered Skin Disease Detection</h3>
+          <p>Built a CNN-based diagnostic tool to analyze skin images and predict disease types. Trained and validated models on labeled medical datasets to enable fast preliminary diagnosis.</p>
+        </article>
+
+        <article class="project">
+          <h3>Graphic Designing Internship Project</h3>
+          <p>Led a year-long greetings campaign for Indian festivals (2024) to be shared across social platforms, producing assets for WhatsApp, Instagram, LinkedIn, Facebook, and Twitter.</p>
+        </article>
+
+        <article class="project">
+          <h3>E-Commerce Website</h3>
+          <p>Built an E-Commerce website as part of Internet and Web Programming coursework. The platform supports buying and selling products with AI-driven 24/7 customer support, private seller-buyer messaging, and a focus on user privacy and usability.</p>
         </article>
       </div>
     </section>
 
+    <section id="experience" class="card">
+      <h2>Internships</h2>
+      <ul>
+        <li><strong>Agartas Academy Co. Ltd.</strong> — Artificial Intelligence (Feb 2024–Apr 2024): AI development, training, and implementation under technical mentorship; completed one major and one minor project.</li>
+        <li><strong>Launched Global</strong> — Graphics Design: Two-month internship focused on advanced graphic design skills and multiple production projects.</li>
+      </ul>
+    </section>
+
+    <section id="education" class="card">
+      <h2>Education</h2>
+      <table class="edu-table">
+        <thead>
+          <tr><th>Program</th><th>Institution</th><th>Tenure</th><th>CGPA / %</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>B. Tech (CSE)</td><td>VIT Bhopal University</td><td>Oct 2023 – Ongoing</td><td>8.87 / 10</td></tr>
+          <tr><td>BS Degree</td><td>IIT Madras University</td><td>Oct 2025 – Ongoing</td><td>—</td></tr>
+          <tr><td>Class XII</td><td>Kendriya Vidyalaya Balrampur</td><td>May 2022</td><td>73.6%</td></tr>
+          <tr><td>Class X</td><td>Kendriya Vidyalaya Balrampur</td><td>May 2020</td><td>93.6%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="achievements" class="card">
+      <h2>Achievements & Extra-curricular</h2>
+      <ul>
+        <li>Gold — Japan Youth Summit 2025</li>
+        <li>Multiple medals in cultural competitions</li>
+        <li>Regional debate & poem-recitation competitor</li>
+        <li>Sanskrit Olympiad school champion</li>
+        <li>Maths Olympiad (school level) — 3rd place</li>
+        <li>Second Step Scout Guide</li>
+        <li>International conference participant; multiple workshops</li>
+      </ul>
+    </section>
+
+    <section id="certifications" class="card">
+      <h2>Certifications</h2>
+      <ul>
+        <li>Project Management</li>
+        <li>Artificial Intelligence Development</li>
+        <li>Graphic Design</li>
+        <li>AWS Technical Essentials</li>
+        <li>AWS Training & Certification</li>
+        <li>AWS Cloud Computing</li>
+      </ul>
+    </section>
+
     <section id="contact" class="card">
       <h2>Contact</h2>
-      <p>If you'd like to get in touch, send an email or use the form below (this demo doesn't actually send messages).</p>
+      <p>Email: <a href="mailto:kr2mikado@gmail.com">kr2mikado@gmail.com</a></p>
+      <p>Phone: +91 81750 80345 / +91 83170 25930</p>
       <form id="contact-form">
         <label>
           Name<br>
@@ -58,6 +139,7 @@
         <p id="form-status" class="muted"></p>
       </form>
     </section>
+
   </main>
 
   <footer class="site-footer">
